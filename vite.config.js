@@ -54,4 +54,5 @@ export default defineConfig({
       },
     }),
   ],
+  base: 'https://snazo21.github.io/portfolio'
 })
